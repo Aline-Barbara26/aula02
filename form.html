@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário HTML</title>
+</head>
+<body>
+    <h1>Formulário em HTML</h1>
+    <form action="/cadastro" method="POST">
+    <div>
+        <label for="user-login">Login: </label>
+        <input type="text" id="user-login" name="login" placeholder="Informe seu login" value="Aline Barbara" required autocomplete="on">
+    </div>
+    <div>
+        <label for="user-pass">Senha: </label>
+        <input type="password"id="user-pass" name="password" placeholder="senha" required minlength="6" maxlength="12" autocomplete="on">
+    </div>
+    <br>
+    <div>
+        <label for="user-age">Idade do usuário</label>
+        <input type="number" id="user-age" min="0" max="120" step="1" name="idade" value="18">
+    </div>
+    <div>
+        <label for="">CPF</label>
+        <input type="text" name="cpf" minlength="11" maxlength="11" value="123456789010" readonly>
+    </div>
+    <div>
+        <label for="user-email">Email: </label>
+        <input type="email" id="user-email" name="email">
+    </div>
+    <div>
+        <label for="user-phone">Telefone</label>
+        <input type="tel" id="user-phone" name="telefone">
+    </div>
+    <div>
+        <label for="user-date">Data de aniverário</label>
+        <input type="date" name="data-aniversario" id="user-date" name="data de aniversario">
+    </div>
+    <br>
+    <div>
+        <label for="user-file">Carregue seu arquivo</label>
+        <input type="file" id="user-file">
+    </div>
+    <br>
+    <div>
+        <label for="user-coment">Comentários</label>
+        <textarea name="comentarios" id="user-coment"></textarea>
+    </div>
+    <fieldset>
+        <legend> Marque seus esportes favoritos</legend>
+
+    <div>
+        <label for="basquete">Basquete</label>
+        <input type="checkbox" name="user-game" id="basquete">
+    </div>
+    <div>
+        <label for="futebol">Futebol</label>
+        <input type="checkbox" name="user-game" id="futebol">
+    </div>
+    <div>
+        <label for="volei">Vôlei</label>
+        <input type="checkbox" name="user-game" id="volei">
+    </div>
+    </fieldset>
+    <fieldset>
+        <legend>Possui Atestado Médico?</legend>
+        <div>
+            <label for="user-medical-yes">Sim</label>
+            <input type="radio" name="atestado" id="user-medical-yes">
+        </div>
+        <div>
+            <label for="user-medical-no">Não</label>
+            <input type="radio" name="atestado" id="user-medical-no">
+        </div>
+    </fieldset>
+    <div>
+        <label for="user-color">Qual sua cor favorita?</label>
+        <input type="color" name="cor" id="user-color">
+    </div>
+    <div>
+        <label for="user-qualification">Nivél de qualificação</label>
+        <input type="range" name="qualificacao" id="user-qualification">
+    </div>
+    <input type="submit" name="enviar" id="user-submit" value="Enviar Dados" disabled>
+    <input type="reset" name="reset" id="user-reset" value="Limpar formulário">
+    <input type="hidden" name="id-hidden" id="user-id" value="ID132">
+
+
+    </form>
+</body>
+</html>
